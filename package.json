@@ -7,9 +7,15 @@
   "scripts": {
     "start": "bun run canvas/src/cli.ts",
     "show": "bun run canvas/src/cli.ts show",
-    "spawn": "bun run canvas/src/cli.ts spawn"
+    "spawn": "bun run canvas/src/cli.ts spawn",
+    "test": "bun test",
+    "test:e2e": "bun test tests/e2e"
   },
   "devDependencies": {
+    "@mariozechner/pi-ai": "^0.38.0",
+    "@mariozechner/pi-coding-agent": "^0.38.0",
+    "@mariozechner/pi-tui": "^0.38.0",
+    "@sinclair/typebox": "^0.34.47",
     "@types/bun": "latest",
     "@types/react": "^19.2.7"
   },
