@@ -675,7 +675,7 @@ The calendar opens inline in pi's TUI. User navigates with arrow keys and presse
         weekOffset: params.weekOffset,
       };
 
-      const result = await ctx.ui.custom<CalendarResult>((tui, theme, done) => {
+      const result = await ctx.ui.custom<CalendarResult>((tui, theme, _kb, done) => {
         const canvas = new CalendarCanvas(config, theme, done);
         return {
           render: (w) => canvas.render(w),
@@ -739,7 +739,7 @@ The document opens inline in pi's TUI. User navigates with arrow keys, uses 'v' 
         title: params.title,
       };
 
-      const result = await ctx.ui.custom<DocumentResult>((tui, theme, done) => {
+      const result = await ctx.ui.custom<DocumentResult>((tui, theme, _kb, done) => {
         const canvas = new DocumentCanvas(config, theme, done);
         return {
           render: (w) => canvas.render(w),
@@ -824,7 +824,7 @@ The flight list opens inline in pi's TUI. User navigates with arrow keys and pre
         flights: params.flights,
       };
 
-      const result = await ctx.ui.custom<FlightResult>((tui, theme, done) => {
+      const result = await ctx.ui.custom<FlightResult>((tui, theme, _kb, done) => {
         const canvas = new FlightCanvas(config, theme, done);
         return {
           render: (w) => canvas.render(w),
@@ -873,7 +873,7 @@ Stops: ${flight.stops === 0 ? "Nonstop" : flight.stops}`,
         return;
       }
 
-      const result = await ctx.ui.custom<CalendarResult>((tui, theme, done) => {
+      const result = await ctx.ui.custom<CalendarResult>((tui, theme, _kb, done) => {
         const canvas = new CalendarCanvas({ title: "Calendar" }, theme, done);
         return {
           render: (w) => canvas.render(w),
